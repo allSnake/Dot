@@ -1,0 +1,13 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="10dp" android:background="@drawable/widget_bg" android:gravity="center_vertical">
+    <TextView android:id="@+id/widget_header" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="●  dot" android:textSize="24sp" android:textStyle="bold" android:textColor="#BCEBD4"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" android:text="Control Center · antippen" android:textSize="12sp" android:textColor="#CDD6D0" android:maxLines="1" android:ellipsize="end"/>
+    <LinearLayout android:id="@+id/widget_details" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginBottom="8dp" android:visibility="gone">
+        <TextView android:id="@+id/widget_tasks" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#E4EDE7" android:textSize="13sp" android:maxLines="1" android:ellipsize="end"/>
+        <TextView android:id="@+id/widget_events" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#E4EDE7" android:textSize="13sp" android:maxLines="1" android:ellipsize="end"/>
+        <TextView android:id="@+id/widget_notes" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#E4EDE7" android:textSize="13sp" android:maxLines="1" android:ellipsize="end"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <TextView android:id="@+id/open_chat" android:layout_width="0dp" android:layout_weight="1" android:layout_height="44dp" android:gravity="center" android:background="@drawable/button_bg" android:text="ChatGPT" android:textStyle="bold" android:textColor="#15362A" android:textSize="14sp"/>
+        <TextView android:id="@+id/new_message" android:layout_width="0dp" android:layout_weight="1" android:layout_height="44dp" android:layout_marginStart="8dp" android:gravity="center" android:background="@drawable/secondary_bg" android:text="Nachricht" android:textColor="#E4EDE7" android:textSize="14sp"/>
+    </LinearLayout>
+</LinearLayout>
